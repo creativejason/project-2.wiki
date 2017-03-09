@@ -1,4 +1,4 @@
 Projects
-- Jason's Sample Project
-  - Home
-  - Category
+- Sample Project
+  - Home Screen
+  - Category Screen
