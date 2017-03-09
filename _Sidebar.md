@@ -1,4 +1,4 @@
 Projects
-- Sample Project
+- Sample Project Overview
   - Home Screen
   - Category Screen
